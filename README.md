@@ -41,7 +41,7 @@
 | 11 | TX141THBv2 | 26 | BL999 |
 | 12 | Oregon2 | 27 | Solight TE44 |
 | 13 | Oregon3 | 28 | Xmart SWS-S003 |
-| 14 | Acurite 592TXR | 29 | Nexus-T *(temp-only, `rtl_433`)* |
+| 14 | Acurite 592TXR | 29 | Nexus-T |
 | 15 | Ambient_Weather | | |
 
 *Note: Some sensors are known by a slightly different name in `rtl_433` (for example, `ThermoPRO-TX4` often decodes as `Prologue-TH`).*
