@@ -1,6 +1,6 @@
-# GEOengineer — Flipper Zero (RogueMaster 420)
+# GEOengineer — Flipper Zero
 
-**GEOengineer** is a Flipper Zero Sub-GHz weather station signal editor and transmitter supporting **29 protocols** — built on the `RogueMaster/flipperzero-firmware-wPlugins` (branch `420`) `weather_station` foundation with an added `Nexus-T` encoder ported from `rtl_433` (`nexus.c`).
+**GEOengineer** is a Flipper Zero Sub-GHz weather station signal editor and transmitter supporting **29 protocols** — built on the `RogueMaster/flipperzero-firmware-wPlugins` (branch `420`) `weather_station` foundation with an added `Nexus-T` encoder ported from `rtl_433` (`nexus.c`). Credits to SkorP for original flipper weather station app!
 
 > *And yes, the name is a tongue-in-cheek nod to "geoengineering" — because if you can't control the real weather, you might as well spoof a thermometer on your own desk.*
 
@@ -54,11 +54,6 @@
 - `scenes/weather_station_scene_tx.c` — Real RogueMaster 420 `subghz_devices_*` async TX scene with internal/external CC1101 selection (`[EXT]`/`[INT]` display badge, safe 5V OTG power), auto-repeat interval (`FuriTimer`, CC1101 sleep between bursts, live countdown, Back stops cleanly)
 - `tests/host_test_encoders.c` — Self-test across all 29 protocols (incl. Nexus-T, Acurite 5n1 `0x31`/`0x38`, EMOS wind/dir/batt, LaCrosse parity, -999/999 °C clamps)
 - `.github/workflows/build-fap.yml` — Automatically builds the compiled `weather_station.fap` on GitHub Actions
-
-## Why is there no prebuilt .fap in the browser?
-This build environment does not include the ARM cross-compiler (`arm-none-eabi-gcc` / `ufbt`). Instead of shipping a fake binary, you get:
-1. Ready-to-use Flipper `.sub` files directly from the **Signal Editor**
-2. This verified C project ZIP for one-click builds via GitHub Actions (`ufbt`) or local compile
 
 ## Disclaimer
 Intended for educational use, testing your own weather stations, and debugging `rtl_433` setups. Always comply with local RF regulations and duty-cycle limits.
