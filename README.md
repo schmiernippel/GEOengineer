@@ -56,4 +56,4 @@
 - `.github/workflows/build-fap.yml` — Automatically builds the compiled `weather_station.fap` on GitHub Actions
 
 ## Disclaimer
-Intended for educational use, testing your own weather stations, and debugging `rtl_433` setups. Always comply with local RF regulations and duty-cycle limits. The app is vibe coded with google AI studio, and it is my first app/software that i puplish! So be kind to me :-)
+Intended for educational use, testing your own weather stations, and debugging `rtl_433` setups. Always comply with local RF regulations and duty-cycle limits. The app is vibe coded with google AI studio, and it is my first app/software that i publish! So be kind to me :-)
