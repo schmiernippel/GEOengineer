@@ -1,0 +1,15 @@
+App(
+    appid="weather_station",
+    name="GEOengineer",
+    apptype=FlipperAppType.EXTERNAL,
+    targets=["f7"],
+    entry_point="weather_station_app",
+    stack_size=4 * 1024,
+    fap_icon="weather_station_10px.png",
+    fap_icon_assets="images",
+    fap_category="Sub-GHz",
+    fap_author="Skorpionm (TX Extension: GEOengineer)",
+    fap_weburl="https://github.com/RogueMaster/flipperzero-firmware-wPlugins/tree/420/applications/external/weather_station",
+    fap_version="2.3-tx",
+    fap_description="GEOengineer: receive, edit measured values (-999..999 C) & sensor ID, and transmit all 29 Sub-GHz weather station protocols",
+)

@@ -1,0 +1,35 @@
+name: Build GEOengineer FAP (RogueMaster 420)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-fap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Host C tests (all 29 protocols, -Werror)
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -O2 \
+            helpers/ws_tx_encoder.c tests/host_test_encoders.c \
+            -o /tmp/host_test_encoders
+          /tmp/host_test_encoders
+
+      - name: Install ufbt
+        run: pip install --upgrade ufbt
+
+      - name: Fetch official firmware target (f7)
+        run: ufbt update --channel=release
+
+      - name: Compile GEOengineer FAP
+        run: ufbt
+
+      - name: Upload .fap artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weather_station-fap
+          path: dist/*.fap
